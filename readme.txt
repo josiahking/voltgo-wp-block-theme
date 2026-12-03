@@ -5,6 +5,7 @@ Tested up to: 7.1.5
 Requires PHP: 7.4
 Version: 1.0.0
 License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 A native Gutenberg block theme inspired by the VoltGo EV charging landing-page concept.
 
@@ -20,6 +21,14 @@ A native Gutenberg block theme inspired by the VoltGo EV charging landing-page c
 - Editable header/footer template parts in /parts.
 - Global design tokens and editor controls in theme.json.
 - Core blocks only; no page builder dependency.
+
+== Compatibility ==
+WordPress 7.1.5 is the declared compatibility target. Live runtime testing against this version has not been independently verified.
+
+== Attribution ==
+Maintained by Josiah Chinedu Gerald (https://github.com/josiahking).
+Project: https://github.com/josiahking/voltgo-wp-block-theme
+The original theme was created with OpenAI assistance and credited OpenAI in its original theme metadata. That development attribution is retained here.
 
 == Notes ==
 The charging-station search and map are visual placeholders. Connect them to a real charger-location API or custom plugin for production functionality.
