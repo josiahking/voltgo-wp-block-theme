@@ -21,7 +21,7 @@ The WordPress theme also includes its original `screenshot.png` for the theme pr
 
 ## Requirements
 
-The original theme metadata specifies WordPress 6.6 or later, PHP 7.4 or later, and theme version 1.0.0. The bundled readme declares WordPress 6.8 as its tested-up-to version; this compatibility claim has not been independently reproduced during the repository preparation.
+The original theme metadata specifies WordPress 6.6 or later, PHP 7.4 or later, and theme version 1.0.0. The theme header and bundled readme now declare `Tested up to: 7.1.5` as the maintainer's compatibility target. Live runtime testing against WordPress 7.1.5 has not been independently verified.
 
 ## Installation
 
@@ -59,4 +59,4 @@ This is a concept theme, not an operational charging platform. The station searc
 
 ## Attribution and licensing
 
-Portfolio repository maintained by [Josiah Chinedu Gerald](https://github.com/josiahking). The original AI-assisted theme metadata credits OpenAI; that attribution is preserved in the imported source. The original `readme.txt` declares GPL-2.0-or-later for the theme. Bundled artwork is derived from the original concept mockup; independent asset licensing has not been verified. Review artwork rights before commercial redistribution.
+Author and maintainer: [Josiah Chinedu Gerald](https://github.com/josiahking). Project home: [VoltGo Block Theme](https://github.com/josiahking/voltgo-wp-block-theme). Contributor identifier: `josiahking` (WordPress.org account ownership has not been verified). The original AI-assisted theme credited OpenAI in its theme metadata; that development attribution is retained here and in `readme.txt`. Theme version remains 1.0.0. The original `readme.txt` declares GPL-2.0-or-later for the theme. Bundled artwork is derived from the original concept mockup; independent asset licensing has not been verified. Review artwork rights before commercial redistribution.
