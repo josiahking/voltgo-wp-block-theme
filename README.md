@@ -1,47 +1,55 @@
 # VoltGo — WordPress Block Theme
 
-VoltGo is a WordPress block-theme portfolio project based on an electric-vehicle charging website concept. Its design explores how a responsive marketing website can be built using the native WordPress block editor (Gutenberg) and Full Site Editing, with reusable content sections and a consistent visual system.
+VoltGo is an AI-assisted portfolio prototype for a fictional electric-vehicle charging platform, built around native Gutenberg blocks and the WordPress Site Editor. The original theme was created in September 2026. It uses no third-party page builder or JavaScript build pipeline.
 
-> **Repository status:** The original theme source archive has not yet been imported into this repository. This README describes the project design and intended source structure; the repository is not currently an installable WordPress theme.
+> **Source import pending:** The original theme archive has been recovered and statically reviewed. The complete source and artwork have not yet been transferred to this repository. This repository is not yet installable.
 
-## Project overview
+## Features
 
-The original project was developed in September 2026 around a fictional EV charging platform. The design includes a landing-page hero, charging solutions for drivers and businesses, sustainability statistics, a three-step charging guide, a mobile-app promotion and a charging-network section.
+- Five reusable homepage patterns: hero, charging solutions, impact statistics, charging guide and app promotion, and charging network locator.
+- Editable header and footer template parts, shared across five block templates.
+- `theme.json` version 3 for global colour, fluid typography, spacing, layout and block styles.
+- Responsive CSS with shared frontend and editor styling.
+- PHP patterns resolve bundled assets using `get_theme_file_uri()` and `esc_url()`.
+- Native WordPress blocks including cover, group, columns, navigation, image, buttons and search.
 
-The station locator is a visual demonstration, not a live charging-station service. The project does not provide payment processing, real-time availability, or a charging backend.
+## Requirements
 
-## Gutenberg and Full Site Editing
+The original theme metadata specifies WordPress 6.6 or later, PHP 7.4 or later, and theme version 1.0.0. The bundled readme declares WordPress 6.8 as its tested-up-to version; this compatibility claim has not been independently reproduced during repository preparation.
 
-The original project was designed around:
+## Installation (after source import)
 
-- Native WordPress core blocks and reusable block patterns.
-- Global design settings and styles through `theme.json`.
-- Editable header and footer template parts.
-- Block-based page templates.
-- Responsive layouts and consistent typography, spacing and colours.
+1. Copy the theme directory containing `style.css`, `theme.json` and `templates/` into `wp-content/themes/`, or upload a ZIP of that directory through **Appearance → Themes**.
+2. Activate **VoltGo Block Theme**.
+3. Open **Appearance → Editor** to customise templates, header, footer and global styles.
+4. Inspect the front-page template and configure the homepage as appropriate.
 
-## Source structure
+No Composer or npm installation is required for the supplied theme.
 
-After the original archive has been imported, the theme structure and requirements will be verified against the actual files. Key WordPress block-theme components include:
+## Original source architecture
 
-| Component | Purpose |
-| --- | --- |
-| `style.css` | Theme metadata and styles |
-| `theme.json` | Global settings, styles and design tokens |
-| `templates/` | Block-based page templates |
-| `parts/` | Reusable template parts |
-| `patterns/` | Reusable content sections |
+```text
+assets/images/       Hero, app and network concept artwork
+parts/               Header and footer template parts
+patterns/            Five reusable PHP block patterns
+templates/           Front page, index, single, page and 404 templates
+functions.php        Editor stylesheet and frontend stylesheet setup
+theme.json           Global design settings and styles
+style.css            Theme metadata and responsive styling
+screenshot.png       Bundled concept preview
+readme.txt           Original WordPress theme metadata and notes
+```
 
-## Installation and development
+The front-page template composes five patterns through `wp:pattern` references.
 
-Once the source import is complete, the theme can be evaluated in a local WordPress installation. The installation package should contain a single theme directory with `style.css`, `theme.json` and its block templates. Activate the installed theme under **Appearance → Themes**, then use **Appearance → Editor** to inspect templates, template parts and global styles.
+## Validation
 
-Exact WordPress and PHP compatibility, installation steps, screenshots and validation results will be documented after reviewing the original source archive. No compatibility or test result is asserted for the current repository.
+The recovered original ZIP passed integrity checks. All six PHP files passed `php -l`. JSON syntax, balanced WordPress block comment nesting, static block attributes and image integrity were checked successfully. Dynamic PHP asset URLs were substituted for static JSON parsing. WordPress activation, Site Editor block validation, browser rendering and accessibility testing have not been performed in this environment.
 
-## Author
+## Demo limitations
 
-[Josiah Chinedu Gerald](https://github.com/josiahking)
+The station search, map, app promotion and statistics are illustrative. Links may use `#` placeholders. Real-time station data, payments and mobile app functionality are outside the theme's scope.
 
-## Licensing
+## Attribution and licensing
 
-The source and image asset licensing will be documented after the original files have been reviewed.
+Portfolio repository maintained by [Josiah Chinedu Gerald](https://github.com/josiahking). The original AI-assisted theme metadata credits OpenAI; that attribution will be preserved in the source. The original `readme.txt` declares GPL-2.0-or-later. Bundled artwork is derived from the original concept mockup; independent asset licensing has not been verified. Review artwork rights before commercial redistribution.
