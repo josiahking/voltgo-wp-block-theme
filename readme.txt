@@ -1,7 +1,7 @@
 === VoltGo Block Theme ===
-Contributors: OpenAI
+Contributors: josiahking
 Requires at least: 6.6
-Tested up to: 6.8
+Tested up to: 7.1.5
 Requires PHP: 7.4
 Version: 1.0.0
 License: GPL-2.0-or-later
