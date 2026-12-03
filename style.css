@@ -1,0 +1,261 @@
+/*
+Theme Name: VoltGo Block Theme
+Theme URI: https://example.com/voltgo
+Author: OpenAI
+Description: A modern EV charging company block theme built with native Gutenberg blocks and Full Site Editing.
+Version: 1.0.0
+Requires at least: 6.6
+Requires PHP: 7.4
+Text Domain: voltgo
+Tags: block-patterns, full-site-editing, custom-colors, custom-logo, featured-images, wide-blocks
+*/
+
+:root {
+  --voltgo-shadow: 0 18px 50px rgba(7, 33, 29, .10);
+  --voltgo-shadow-soft: 0 8px 28px rgba(7, 33, 29, .08);
+}
+
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+
+.voltgo-eyebrow {
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  font-size: .78rem;
+  font-weight: 700;
+}
+
+.voltgo-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 1px 0 rgba(255,255,255,.06);
+}
+
+.voltgo-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #59f17a, #11bb65);
+  color: #071c1a;
+  font-size: 1.45rem;
+  line-height: 1;
+  box-shadow: 0 8px 20px rgba(38, 224, 110, .22);
+}
+
+.voltgo-header .wp-block-navigation-item__content:hover,
+.voltgo-header .wp-block-navigation-item__content:focus {
+  color: var(--wp--preset--color--lime);
+}
+
+.voltgo-hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+}
+
+.voltgo-hero .wp-block-cover__background {
+  background: linear-gradient(90deg, rgba(5,29,27,.98) 0%, rgba(5,29,27,.90) 42%, rgba(5,29,27,.33) 72%, rgba(5,29,27,.18) 100%) !important;
+}
+
+.voltgo-hero-copy {
+  max-width: 720px;
+}
+
+.voltgo-hero h1 {
+  text-wrap: balance;
+  letter-spacing: -.045em;
+}
+
+.voltgo-button-primary .wp-block-button__link,
+.voltgo-button-secondary .wp-block-button__link {
+  transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease;
+}
+
+.voltgo-button-primary .wp-block-button__link:hover,
+.voltgo-button-secondary .wp-block-button__link:hover {
+  transform: translateY(-2px);
+}
+
+.voltgo-button-primary .wp-block-button__link:hover {
+  box-shadow: 0 12px 32px rgba(73, 235, 116, .25);
+}
+
+.voltgo-hero-features {
+  margin-top: 52px;
+}
+
+.voltgo-feature-chip {
+  border-top: 1px solid rgba(255,255,255,.13);
+  padding-top: 16px;
+}
+
+.voltgo-icon-dot {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ddf9e7;
+  color: #0f8f55;
+  font-weight: 800;
+  font-size: 1.15rem;
+  flex: 0 0 auto;
+}
+
+.voltgo-card {
+  height: 100%;
+  border: 1px solid #e2ebe7;
+  border-radius: 20px;
+  padding: 30px;
+  background: #ffffff;
+  box-shadow: var(--voltgo-shadow-soft);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.voltgo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--voltgo-shadow);
+}
+
+.voltgo-statbar {
+  position: relative;
+  overflow: hidden;
+}
+
+.voltgo-statbar:before,
+.voltgo-statbar:after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(6px);
+  pointer-events: none;
+}
+.voltgo-statbar:before {
+  width: 280px;
+  height: 280px;
+  left: -120px;
+  top: -160px;
+  background: rgba(75,234,116,.10);
+}
+.voltgo-statbar:after {
+  width: 240px;
+  height: 240px;
+  right: -80px;
+  bottom: -160px;
+  background: rgba(75,234,116,.08);
+}
+
+.voltgo-step {
+  position: relative;
+  padding-right: 18px;
+}
+
+.voltgo-step-number {
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  background: #ddf9e7;
+  color: #0f8f55;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.voltgo-app-panel {
+  border-radius: 26px;
+  overflow: hidden;
+  background: linear-gradient(145deg, #f4fbf7 0%, #ffffff 72%);
+  border: 1px solid #e2ebe7;
+  box-shadow: var(--voltgo-shadow-soft);
+}
+
+.voltgo-app-panel img {
+  border-radius: 20px;
+  box-shadow: 0 22px 45px rgba(7,33,29,.18);
+}
+
+.voltgo-store-badge .wp-block-button__link {
+  min-width: 150px;
+}
+
+.voltgo-network-card {
+  border-radius: 24px;
+  background: #f6faf8;
+  border: 1px solid #e1ebe6;
+  overflow: hidden;
+}
+
+.voltgo-network-card img {
+  width: 100%;
+  min-height: 330px;
+  object-fit: cover;
+}
+
+.voltgo-footer {
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+
+.voltgo-footer a { text-decoration: none; }
+.voltgo-footer a:hover { color: var(--wp--preset--color--lime); }
+
+.voltgo-footer-links p { margin-block: .42rem; }
+
+.voltgo-section {
+  padding-top: clamp(70px, 8vw, 112px);
+  padding-bottom: clamp(70px, 8vw, 112px);
+}
+
+.voltgo-section-tight {
+  padding-top: clamp(52px, 6vw, 80px);
+  padding-bottom: clamp(52px, 6vw, 80px);
+}
+
+.voltgo-rounded-image img {
+  border-radius: 22px;
+}
+
+.voltgo-search .wp-block-search__inside-wrapper {
+  border: 1px solid #d8e5df;
+  border-radius: 14px;
+  background: #fff;
+  padding: 5px;
+}
+
+.voltgo-search .wp-block-search__input {
+  border: 0;
+  background: transparent;
+  padding: 12px 14px;
+}
+
+.voltgo-search .wp-block-search__button {
+  border-radius: 10px;
+  background: var(--wp--preset--color--lime);
+  color: var(--wp--preset--color--ink);
+  border: 0;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .voltgo-header .wp-block-buttons { display: none; }
+  .voltgo-hero { min-height: 610px; }
+  .voltgo-hero .wp-block-cover__background {
+    background: linear-gradient(180deg, rgba(5,29,27,.96) 0%, rgba(5,29,27,.84) 66%, rgba(5,29,27,.45) 100%) !important;
+  }
+  .voltgo-hero-features { margin-top: 36px; }
+}
+
+@media (max-width: 600px) {
+  .voltgo-header { position: relative; }
+  .voltgo-hero { min-height: 680px; }
+  .voltgo-hero h1 { font-size: clamp(2.7rem, 13vw, 4.3rem) !important; }
+  .voltgo-card { padding: 24px; }
+  .voltgo-section { padding-top: 64px; padding-bottom: 64px; }
+}
