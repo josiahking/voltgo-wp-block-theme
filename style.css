@@ -1,11 +1,15 @@
 /*
 Theme Name: VoltGo Block Theme
-Theme URI: https://example.com/voltgo
-Author: OpenAI
+Theme URI: https://github.com/josiahking/voltgo-wp-block-theme
+Author: Josiah Chinedu Gerald
+Author URI: https://github.com/josiahking
 Description: A modern EV charging company block theme built with native Gutenberg blocks and Full Site Editing.
 Version: 1.0.0
 Requires at least: 6.6
+Tested up to: 7.1.5
 Requires PHP: 7.4
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: voltgo
 Tags: block-patterns, full-site-editing, custom-colors, custom-logo, featured-images, wide-blocks
 */
